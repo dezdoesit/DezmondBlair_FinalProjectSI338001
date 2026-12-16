@@ -10,7 +10,6 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Dezmond Blair · iOS and visionOS engineer">
   <meta property="og:description" content="Dezmond Blair is an iOS and visionOS engineer building spatial interfaces in Swift, SwiftUI, and RealityKit. UX Research and Design student at the University of Michigan, graduating May 2027.">
-  <meta property="og:image" content="https://dezdoesit.github.io/assets/media/headshot.jpg">
   <link rel="icon" type="image/png" href="images/dez.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -18,8 +17,6 @@
   <a href="#main" class="skip-link">Skip to content</a>
   <div class="shell">
     <header class="identity">
-      <img class="brand" src="assets/media/hero.png" width="1304" height="734" alt="Graphic of thick black bars on white and bright green, forming a blocky angled mark.">
-      <img class="headshot" src="assets/media/headshot.jpg" width="818" height="1071" alt="Portrait of Dezmond Blair in a navy shirt, on a pink, orange, and green backdrop with a plus sign, quotation marks, a pill icon, and a mountain-biking app icon.">
       <h1>Dezmond Blair</h1>
       <p class="pitch">iOS and visionOS engineer building spatial interfaces in Swift, SwiftUI, and RealityKit.</p>
       <p class="meta">UX Research and Design, University of Michigan School of Information. Graduating May 2027.</p>
@@ -44,17 +41,40 @@
         <section aria-labelledby="featured-heading">
           <h2 id="featured-heading" class="section-label">Featured</h2>
           <div class="entries">
-            <article class="entry">
+            <article class="entry" id="gofundme">
               <header class="entry-head">
-                <h3>GoFundMe widget</h3>
+                <h3>GoFundMe</h3>
                 <p class="when">2026</p>
               </header>
               <p class="metric"><span>76K refreshes</span><span>2.09% iOS enablement</span></p>
-              <p>Built the SwiftUI and WidgetKit states for GoFundMe’s first native iOS widget. After launch it reached 76K refreshes and 2.09% iOS enablement.</p>
+              <p>Built GoFundMe’s first native iOS widget and the in-app App Store rating and feedback flow. The widget’s SwiftUI and WidgetKit states reached 76K refreshes and 2.09% iOS enablement after launch. The rating flow asks about the app experience, collects written feedback, and can send a rating on to the App Store.</p>
               <p class="kicker">Software Engineer Intern, Native Mobile · San Francisco</p>
-              <ul class="tags" aria-label="Tools for GoFundMe widget">
+              <ul class="tags" aria-label="Tools for GoFundMe">
                 <li>SwiftUI</li>
                 <li>WidgetKit</li>
+              </ul>
+              <h4 class="gallery-label">Widget states</h4>
+              <ul class="frames frames-widget">
+                <li><img src="assets/media/gfm-widget-signed-out.jpg" width="558" height="592" alt="Small GoFundMe widget, signed out. It reads One step away, Sign in to see your fundraiser progress here."></li>
+                <li><img src="assets/media/gfm-widget-empty.jpg" width="1000" height="499" alt="Medium GoFundMe widget with no fundraiser yet. It reads Your fundraiser will appear here, with a Start a GoFundMe button."></li>
+              </ul>
+              <h4 class="gallery-label">Rating and feedback</h4>
+              <ul class="frames frames-phone">
+                <li><img src="assets/media/gfm-rating-stars.jpg" width="720" height="657" alt="GoFundMe rating sheet asking How’s your experience with the GoFundMe app, with five empty stars."></li>
+                <li><img src="assets/media/gfm-rating-feedback.jpg" width="720" height="946" alt="GoFundMe feedback sheet titled Share your experience, with a field reading What can we improve and a Send feedback button."></li>
+                <li><img src="assets/media/gfm-rating-app-store.jpg" width="720" height="687" alt="GoFundMe sheet reading Thanks for your feedback, with a Rate us on the App Store button."></li>
+                <li><img src="assets/media/gfm-rating-submitted.jpg" width="720" height="570" alt="GoFundMe sheet reading Feedback submitted, with a Close button."></li>
+              </ul>
+            </article>
+
+            <article class="entry" id="command-cuff">
+              <header class="entry-head">
+                <h3>Command Cuff</h3>
+              </header>
+              <p class="kicker">visionOS research prototype (UAH research position)</p>
+              <ul class="frames frames-spatial">
+                <li><img src="assets/media/command-cuff-convoy.jpg" width="860" height="620" alt="Command Cuff wrist HUD in visionOS. It reads 0033, Convoy South, D4 Corridor."></li>
+                <li><img src="assets/media/command-cuff-sync.jpg" width="1090" height="700" alt="Command Cuff sync and panel window, with Sync Toggle, Hide Immersive Space, Open Panel View, and Open Map Playground."></li>
               </ul>
             </article>
 
@@ -99,7 +119,10 @@
                 </div>
                 <button type="button" class="demo-toggle" aria-controls="demo-dreamie" aria-pressed="false">Play Dreamie demo</button>
               </figure>
-              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/Dreamie">GitHub<span class="visually-hidden"> repository for Dreamie (opens in a new tab)</span></a></p>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/Dreamie">GitHub<span class="visually-hidden"> repository for Dreamie (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://vimeo.com/1071932940">Demo<span class="visually-hidden"> video for Dreamie (opens in a new tab)</span></a>
+              </p>
             </article>
 
             <article class="entry">
@@ -118,6 +141,10 @@
                 </div>
                 <button type="button" class="demo-toggle" aria-controls="demo-health-heroes" aria-pressed="false">Play Health Heroes demo</button>
               </figure>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/hunterh37/BadApplesRealityHack">GitHub<span class="visually-hidden"> repository for Health Heroes (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://vimeo.com/1050542928">Demo<span class="visually-hidden"> video for Health Heroes (opens in a new tab)</span></a>
+              </p>
             </article>
 
             <article class="entry">
@@ -143,7 +170,10 @@
                 </div>
                 <button type="button" class="demo-toggle" aria-controls="demo-medvision" aria-pressed="false">Play MedVision demo</button>
               </figure>
-              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/MedVision">GitHub<span class="visually-hidden"> repository for MedVision (opens in a new tab)</span></a></p>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/UCRevolution">GitHub<span class="visually-hidden"> repository for MedVision at UC Revolution (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://youtu.be/5o5lz01KccU">Demo<span class="visually-hidden"> video for MedVision (opens in a new tab)</span></a>
+              </p>
             </article>
 
             <article class="entry">
@@ -169,6 +199,10 @@
                 </div>
                 <button type="button" class="demo-toggle" aria-controls="demo-hirevision" aria-pressed="false">Play HireVision demo</button>
               </figure>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/SpartaHack10">GitHub<span class="visually-hidden"> repository for HireVision (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://vimeo.com/1072212051">Demo<span class="visually-hidden"> video for HireVision (opens in a new tab)</span></a>
+              </p>
             </article>
 
             <article class="entry">
@@ -222,6 +256,7 @@
                 </div>
                 <button type="button" class="demo-toggle" aria-controls="demo-spatial-pong" aria-pressed="false">Play Spatial Pong demo</button>
               </figure>
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/nickross4444/Spatial-Pong">GitHub<span class="visually-hidden"> repository for Spatial Pong (opens in a new tab)</span></a></p>
             </article>
 
             <article class="entry">
@@ -254,6 +289,7 @@
                 <li>Shopify</li>
               </ul>
               <img class="project-still mark" src="assets/media/paradigm-xr.png" width="274" height="274" alt="Paradigm XR logo: the letters PXR, with a green X.">
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/posts/eddie-taliaferro-ii_here-is-a-website-preview-for-my-upcoming-activity-7271195130043289600-DQO4/">Preview<span class="visually-hidden"> of Paradigm XR on LinkedIn (opens in a new tab)</span></a></p>
             </article>
 
             <article class="entry">
@@ -269,6 +305,7 @@
                 <li>Stripe</li>
               </ul>
               <img class="project-still" src="assets/media/bereworn.png" width="548" height="690" alt="Illustration of a blue t-shirt on a hanger, with a white cat face on the chest, against pale purple." loading="lazy">
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://www.bereworn.com/">bereworn.com<span class="visually-hidden"> (opens in a new tab)</span></a></p>
             </article>
 
             <article class="entry">
@@ -284,6 +321,7 @@
                 <li>Stripe</li>
               </ul>
               <img class="project-still mark" src="assets/media/evagenomics.png" width="1920" height="1604" alt="EvaGenomics mark: a black silhouette of a head in profile whose neck becomes a DNA helix." loading="lazy">
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://evagenomics.com">evagenomics.com<span class="visually-hidden"> (opens in a new tab)</span></a></p>
             </article>
           </div>
           <p class="note">I’m available for freelance work and would love to discuss how I can help bring ideas to life.</p>

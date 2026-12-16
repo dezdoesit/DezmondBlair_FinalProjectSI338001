@@ -75,21 +75,7 @@ summary:focus-visible {
   padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1.15rem, 4vw, 2.25rem) 3rem;
 }
 
-.brand {
-  width: min(100%, 16rem);
-  height: auto;
-  margin-bottom: 1.15rem;
-}
-
 .identity { align-self: start; }
-
-.headshot {
-  width: 5.25rem;
-  height: auto;
-  display: block;
-  margin-bottom: 0.9rem;
-  border: 1px solid var(--line);
-}
 
 h1 {
   margin: 0;
@@ -195,6 +181,37 @@ section + section,
   align-items: baseline;
   gap: 1rem;
 }
+
+.gallery-label {
+  margin: 1.05rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.frames {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.frames li { margin: 0; }
+
+.frames img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #f6f6f6;
+}
+
+.frames-widget li { flex: 1 1 14rem; max-width: 18rem; }
+.frames-phone li { flex: 1 1 15rem; max-width: 17.5rem; }
+.frames-spatial li { flex: 1 1 16rem; max-width: 24rem; }
 
 .entry h3,
 .skill-groups h3 {
