@@ -3,106 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Photography">
-  <title>Photography – Dez Blair</title>
+  <meta name="description" content="Film photographs by Dezmond Blair.">
+  <title>Film photography · Dezmond Blair</title>
+  <link rel="canonical" href="https://dezdoesit.github.io/photography.html">
+  <meta property="og:url" content="https://dezdoesit.github.io/photography.html">
   <link rel="icon" type="image/png" href="images/dez.png">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="dist/css/lightbox.css">
-  <style>
-    .photo-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: var(--space-sm);
-    }
-    @media (min-width: 600px) {
-      .photo-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (min-width: 900px) {
-      .photo-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-    .photo-grid a {
-      display: block;
-      width: 100%;
-      aspect-ratio: 1;
-      overflow: hidden;
-    }
-    .photo-grid img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .photo-grid img:hover { opacity: 0.9; }
-  </style>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
-  <div class="page" role="document">
-    <header>
-      <div class="container">
-        <a href="index.html" class="site-title">Back</a>
-      </div>
-    </header>
-
-    <main id="main">
-      <div class="container">
-        <section class="section" aria-labelledby="photo-heading">
-          <div class="section-header">
-            <h1 id="photo-heading" class="section-title">Photography</h1>
-          </div>
-          <div class="photo-grid">
-          </div>
-        </section>
-      </div>
+  <div class="shell">
+    <main id="main" class="page-intro" tabindex="-1">
+      <p><a href="index.html">Dezmond Blair</a></p>
+      <h1>Film photography</h1>
+      <ul class="photo-grid">
+        <li><a href="images/Blair003046-R1-E030.jpg"><img src="images/Blair003046-R1-E030.jpg" width="1228" height="1818" alt="Film photograph, roll Blair003046, frame 30" loading="lazy"></a></li>
+        <li><a href="images/Blair003046-R1-E031.jpg"><img src="images/Blair003046-R1-E031.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003046, frame 31" loading="lazy"></a></li>
+        <li><a href="images/Blair003046-R1-E032.jpg"><img src="images/Blair003046-R1-E032.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003046, frame 32" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E002.jpg"><img src="images/Blair003098-R1-E002.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003098, frame 2" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E003.jpg"><img src="images/Blair003098-R1-E003.jpg" width="1228" height="1818" alt="Film photograph, roll Blair003098, frame 3" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E007.jpg"><img src="images/Blair003098-R1-E007.jpg" width="1228" height="1818" alt="Film photograph, roll Blair003098, frame 7" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E012.jpg"><img src="images/Blair003098-R1-E012.jpg" width="1228" height="1818" alt="Film photograph, roll Blair003098, frame 12" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E015.jpg"><img src="images/Blair003098-R1-E015.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003098, frame 15" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E017.jpg"><img src="images/Blair003098-R1-E017.jpg" width="1228" height="1818" alt="Film photograph, roll Blair003098, frame 17" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E020.jpg"><img src="images/Blair003098-R1-E020.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003098, frame 20" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E033.jpg"><img src="images/Blair003098-R1-E033.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003098, frame 33" loading="lazy"></a></li>
+        <li><a href="images/Blair003098-R1-E036.jpg"><img src="images/Blair003098-R1-E036.jpg" width="1818" height="1228" alt="Film photograph, roll Blair003098, frame 36" loading="lazy"></a></li>
+      </ul>
     </main>
-
-    <footer>
-      <div class="container">
-        <img src="images/dez.png" alt="" class="footer-icon" aria-hidden="true" tabindex="-1">
-      </div>
-    </footer>
   </div>
-
-  <script>
-    const IMAGE_FILES = [
-      { file: 'Blair003046-R1-E030.jpg', alt: 'Photography work from roll Blair003046, frame 30' },
-      { file: 'Blair003046-R1-E031.jpg', alt: 'Photography work from roll Blair003046, frame 31' },
-      { file: 'Blair003046-R1-E032.jpg', alt: 'Photography work from roll Blair003046, frame 32' },
-      { file: 'Blair003098-R1-E002.jpg', alt: 'Photography work from roll Blair003098, frame 2' },
-      { file: 'Blair003098-R1-E003.jpg', alt: 'Photography work from roll Blair003098, frame 3' },
-      { file: 'Blair003098-R1-E007.jpg', alt: 'Photography work from roll Blair003098, frame 7' },
-      { file: 'Blair003098-R1-E012.jpg', alt: 'Photography work from roll Blair003098, frame 12' },
-      { file: 'Blair003098-R1-E015.jpg', alt: 'Photography work from roll Blair003098, frame 15' },
-      { file: 'Blair003098-R1-E017.jpg', alt: 'Photography work from roll Blair003098, frame 17' },
-      { file: 'Blair003098-R1-E020.jpg', alt: 'Photography work from roll Blair003098, frame 20' },
-      { file: 'Blair003098-R1-E033.jpg', alt: 'Photography work from roll Blair003098, frame 33' },
-      { file: 'Blair003098-R1-E036.jpg', alt: 'Photography work from roll Blair003098, frame 36' }
-    ];
-
-    const photoGrid = document.querySelector('.photo-grid');
-    const fragment = document.createDocumentFragment();
-    IMAGE_FILES.forEach(({ file, alt }) => {
-      const link = document.createElement('a');
-      link.href = `images/${file}`;
-      link.setAttribute('data-lightbox', 'photography');
-      link.setAttribute('data-title', file);
-      
-      const img = document.createElement('img');
-      img.src = `images/${file}`;
-      img.alt = alt;
-      img.loading = 'lazy';
-      
-      link.appendChild(img);
-      fragment.appendChild(link);
-    });
-    photoGrid.appendChild(fragment);
-  </script>
-  <script src="dist/js/lightbox-plus-jquery.js" aria-hidden="true"></script>
-  <script aria-hidden="true">
-    lightbox.option({
-      resizeDuration: 200,
-      wrapAround: true
-    });
-  </script>
-  <script src="js/main.js" aria-hidden="true"></script>
 </body>
 </html>

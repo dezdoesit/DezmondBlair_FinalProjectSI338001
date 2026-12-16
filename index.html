@@ -3,94 +3,565 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Designer focused on form, function, and interactive software.">
-  <title>Dez Blair</title>
+  <meta name="description" content="Dezmond Blair is an iOS and visionOS engineer building spatial interfaces in Swift, SwiftUI, and RealityKit. UX Research and Design student at the University of Michigan, graduating May 2027.">
+  <title>Dezmond Blair · iOS and visionOS engineer</title>
+  <link rel="canonical" href="https://dezdoesit.github.io/">
+  <meta property="og:url" content="https://dezdoesit.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dezmond Blair · iOS and visionOS engineer">
+  <meta property="og:description" content="Dezmond Blair is an iOS and visionOS engineer building spatial interfaces in Swift, SwiftUI, and RealityKit. UX Research and Design student at the University of Michigan, graduating May 2027.">
   <link rel="icon" type="image/png" href="images/dez.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
-  <div class="page" role="document">
-    <header>
-      <div class="container">
-        <a href="index.html" class="site-title">Dez's Portfolio</a>
-      </div>
+  <div class="shell">
+    <header class="identity">
+      <h1>Dezmond Blair</h1>
+      <p class="pitch">iOS and visionOS engineer building spatial interfaces in Swift, SwiftUI, and RealityKit.</p>
+      <p class="meta">UX Research and Design, University of Michigan School of Information. Graduating May 2027.</p>
+      <ul class="hero-links">
+        <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit">GitHub<span class="visually-hidden"> profile (opens in a new tab)</span></a></li>
+        <li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/dezb">LinkedIn<span class="visually-hidden"> profile (opens in a new tab)</span></a></li>
+        <li><a href="images/Dezmond-Blair-Resume.pdf">Resume (PDF)</a></li>
+      </ul>
+      <nav class="site-nav" aria-label="On this page">
+        <ol>
+          <li><a href="#work"><span class="nav-num" aria-hidden="true">1</span>Work</a></li>
+          <li><a href="#experience"><span class="nav-num" aria-hidden="true">2</span>Experience</a></li>
+          <li><a href="#skills"><span class="nav-num" aria-hidden="true">3</span>Skills</a></li>
+          <li><a href="#education"><span class="nav-num" aria-hidden="true">4</span>Education</a></li>
+          <li><a href="#contact"><span class="nav-num" aria-hidden="true">5</span>Contact</a></li>
+        </ol>
+      </nav>
     </header>
 
-    <main id="main">
-      <div class="container">
-        <section class="intro">
-          <p>I'm a designer who loves to code. I also enjoy topics like HCI, mixed reality, and prototyping. I enjoy dreaming up ambitious tools that solve complex problems in creative ways. I am currently a UI/UX research student at University of Michigan and an admirer of film photography.</p>
-          <p><a href="photography.html">Check out my photos by clicking this link ↗</a>.</p>
-          <p class="current">Currently, a research assistant at the University of Alabama.</p>
+    <main id="main" tabindex="-1">
+      <div id="work">
+        <section aria-labelledby="featured-heading">
+          <h2 id="featured-heading" class="section-label">Featured</h2>
+          <div class="entries">
+            <article class="entry" id="gofundme">
+              <header class="entry-head">
+                <h3>GoFundMe</h3>
+                <p class="when">2026</p>
+              </header>
+              <p class="metric"><span>76K refreshes</span><span>2.09% iOS enablement</span></p>
+              <p>Built GoFundMe’s first native iOS widget and the in-app App Store rating and feedback flow. The widget’s SwiftUI and WidgetKit states reached 76K refreshes and 2.09% iOS enablement after launch. The rating flow asks about the app experience, collects written feedback, and can send a rating on to the App Store.</p>
+              <p class="kicker">Software Engineer Intern, Native Mobile · San Francisco</p>
+              <ul class="tags" aria-label="Tools for GoFundMe">
+                <li>SwiftUI</li>
+                <li>WidgetKit</li>
+              </ul>
+              <h4 class="gallery-label">Widget states</h4>
+              <ul class="frames frames-widget">
+                <li><img src="assets/media/gfm-widget-signed-out.jpg" width="558" height="592" alt="Small GoFundMe widget, signed out. It reads One step away, Sign in to see your fundraiser progress here."></li>
+                <li><img src="assets/media/gfm-widget-empty.jpg" width="1000" height="499" alt="Medium GoFundMe widget with no fundraiser yet. It reads Your fundraiser will appear here, with a Start a GoFundMe button."></li>
+              </ul>
+              <h4 class="gallery-label">Rating and feedback</h4>
+              <p>The improved rating prompt rolled out to 100% of iOS users in November 2026. About 11% of prompted users leave a rating, about 83% of those ratings are 5 stars, and the redesigned thank-you screen sends about 25% of 5-star raters to the App Store. Store clicks hit an all-time high of about 200 a week.</p>
+              <ul class="frames frames-phone">
+                <li><img src="assets/media/gfm-rating-stars.jpg" width="720" height="657" alt="GoFundMe rating sheet asking How’s your experience with the GoFundMe app, with five empty stars."></li>
+                <li><img src="assets/media/gfm-rating-feedback.jpg" width="720" height="946" alt="GoFundMe feedback sheet titled Share your experience, with a field reading What can we improve and a Send feedback button."></li>
+                <li><img src="assets/media/gfm-rating-app-store.jpg" width="720" height="687" alt="GoFundMe sheet reading Thanks for your feedback, with a Rate us on the App Store button."></li>
+                <li><img src="assets/media/gfm-rating-submitted.jpg" width="720" height="570" alt="GoFundMe sheet reading Feedback submitted, with a Close button."></li>
+              </ul>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>Currents≈</h3>
+                <p class="when">2025</p>
+              </header>
+              <p class="metric"><span>About 1,000 early users</span><span>No. 124 in U.S. Social Networking</span></p>
+              <p>Did most of the iOS work on a social app built from scratch for Columbia students: custom camera and media flows, real-time feeds and messaging, Firebase push notifications, and LangChain workflows. Launched to about 1,000 early users and peaked at No. 124 in the U.S. App Store Social Networking category.</p>
+              <p class="kicker">Founding Mobile Engineer · Biography Industries · Cambridge</p>
+              <ul class="tags" aria-label="Tools for Currents">
+                <li>SwiftUI</li>
+                <li>UIKit</li>
+                <li>AVFoundation</li>
+                <li>Firebase</li>
+                <li>LangChain</li>
+              </ul>
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://apps.apple.com/us/app/currents/id6747844235">App Store<span class="visually-hidden"> listing for Currents (opens in a new tab)</span></a></p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>Dreamie</h3>
+                <p class="when"><time datetime="2025-03">March 2025</time></p>
+              </header>
+              <p>Generate AI-powered spatial images with your voice and step into your dreams in visionOS.</p>
+              <ul class="tags" aria-label="Tools for Dreamie">
+                <li>visionOS</li>
+                <li>OpenAI</li>
+                <li>RealityKit</li>
+                <li>SwiftUI</li>
+                <li>HEIC</li>
+                <li>EXIF</li>
+              </ul>
+              <figure class="demo">
+                <div class="demo-stage">
+                  <img src="assets/media/dreamie-poster.jpg" width="480" height="270" alt="Dreamie on visionOS: a floating window titled Record Your Dream, with the prompt “Your dream will appear here” and a Recording control, in a room with glass doors.">
+                  <video id="demo-dreamie" hidden width="480" height="270" poster="assets/media/dreamie-poster.jpg" playsinline muted loop preload="none" tabindex="-1" aria-hidden="true">
+                    <source src="assets/media/dreamie.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <button type="button" class="demo-toggle" aria-controls="demo-dreamie" aria-pressed="false">Play Dreamie demo</button>
+              </figure>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/Dreamie">GitHub<span class="visually-hidden"> repository for Dreamie (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://vimeo.com/1071932940">Demo<span class="visually-hidden"> video for Dreamie (opens in a new tab)</span></a>
+              </p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>Health Heroes</h3>
+                <p class="when"><time datetime="2025-01">January 2025</time></p>
+              </header>
+              <p class="award">MIT Reality Hack winner</p>
+              <p>Immersive cross-platform game where the Apple Vision Pro user plays as a patient while iPhone users act as rescuers.</p>
+              <figure class="demo">
+                <div class="demo-stage">
+                  <img src="assets/media/health-heroes-poster.jpg" width="480" height="270" alt="Health Heroes: people in a hallway hold up phones while red hearts and a heart-rate readout of 160 BPM float in the space.">
+                  <video id="demo-health-heroes" hidden width="480" height="270" poster="assets/media/health-heroes-poster.jpg" playsinline muted loop preload="none" tabindex="-1" aria-hidden="true">
+                    <source src="assets/media/health-heroes.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <button type="button" class="demo-toggle" aria-controls="demo-health-heroes" aria-pressed="false">Play Health Heroes demo</button>
+              </figure>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/hunterh37/BadApplesRealityHack">GitHub<span class="visually-hidden"> repository for Health Heroes (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://vimeo.com/1050542928">Demo<span class="visually-hidden"> video for Health Heroes (opens in a new tab)</span></a>
+              </p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>MedVision</h3>
+                <p class="when"><time datetime="2025-02">February 2025</time></p>
+              </header>
+              <p class="award">UC Revolution Hackathon winner</p>
+              <p>AR app to find relevant clinical trials, register, receive real-time doctor instructions, and securely send health data to healthcare professionals.</p>
+              <ul class="tags" aria-label="Tools for MedVision">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>HealthKit</li>
+                <li>Cloudflare</li>
+                <li>Swift</li>
+              </ul>
+              <figure class="demo">
+                <div class="demo-stage">
+                  <img src="assets/media/medvision-poster.jpg" width="480" height="270" alt="MedVision: a translucent panel titled Available Clinical Trials lists Trial 1 through Trial 8, with a hand in front of the panel.">
+                  <video id="demo-medvision" hidden width="480" height="270" poster="assets/media/medvision-poster.jpg" playsinline muted loop preload="none" tabindex="-1" aria-hidden="true">
+                    <source src="assets/media/medvision.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <button type="button" class="demo-toggle" aria-controls="demo-medvision" aria-pressed="false">Play MedVision demo</button>
+              </figure>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/UCRevolution">GitHub<span class="visually-hidden"> repository for MedVision at UC Revolution (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://youtu.be/5o5lz01KccU">Demo<span class="visually-hidden"> video for MedVision (opens in a new tab)</span></a>
+              </p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>HireVision</h3>
+                <p class="when"><time datetime="2025-03">March 2025</time></p>
+              </header>
+              <p class="award">SpartaHack 10 winner</p>
+              <p>Conversational AI chatbot using NLP to provide customer support and answer common questions for businesses.</p>
+              <ul class="tags" aria-label="Tools for HireVision">
+                <li>Fetch.ai</li>
+                <li>visionOS</li>
+                <li>Cloudflare</li>
+                <li>Swift</li>
+                <li>Gemini</li>
+              </ul>
+              <figure class="demo">
+                <div class="demo-stage">
+                  <img src="assets/media/hirevision-poster.jpg" width="480" height="270" alt="HireVision: a large panel titled Welcome to your Hire Vision, with three sections and a hand pointing at the panel.">
+                  <video id="demo-hirevision" hidden width="480" height="270" poster="assets/media/hirevision-poster.jpg" playsinline muted loop preload="none" tabindex="-1" aria-hidden="true">
+                    <source src="assets/media/hirevision.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <button type="button" class="demo-toggle" aria-controls="demo-hirevision" aria-pressed="false">Play HireVision demo</button>
+              </figure>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/SpartaHack10">GitHub<span class="visually-hidden"> repository for HireVision (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://vimeo.com/1072212051">Demo<span class="visually-hidden"> video for HireVision (opens in a new tab)</span></a>
+              </p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>MTBXTREME</h3>
+                <p class="when"><time datetime="2024">2024</time></p>
+              </header>
+              <p class="award">Swift Student Challenge Distinguished Winner</p>
+              <p>Immersive iPad mountain-biking experience with a 360-degree trail view. Featured by Apple Newsroom.</p>
+              <ul class="tags" aria-label="Tools for MTBXTREME">
+                <li>Swift</li>
+                <li>SwiftUI</li>
+                <li>ARKit</li>
+                <li>RealityKit</li>
+              </ul>
+              <p class="entry-links">
+                <a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/MTBXTREME">GitHub<span class="visually-hidden"> repository for MTBXTREME (opens in a new tab)</span></a>
+                <a target="_blank" rel="noopener noreferrer" href="https://www.apple.com/newsroom/2024/05/meet-three-swift-student-challenge-winners-changing-the-future-through-coding/">Apple Newsroom<span class="visually-hidden"> feature (opens in a new tab)</span></a>
+              </p>
+              <figure class="frame">
+                <img src="images/timpic.jpeg" width="1500" height="750" alt="Dez Blair holds an iPad while Tim Cook points toward him and smiles.">
+                <figcaption>With Tim Cook.</figcaption>
+              </figure>
+            </article>
+          </div>
         </section>
 
-        <div class="two-col">
-          <section aria-labelledby="contact-heading">
-            <div class="col-header">
-              <h2 id="contact-heading">Contact</h2>
-              <span>[2]</span>
-            </div>
-            <ul class="col-list">
-              <li><span class="num">1</span><a href="https://x.com/dezdoesios">Twitter</a></li>
-              <li><span class="num">2</span><a href="mailto:dez.blair@icloud.com">Mail</a></li>
-              <li><span class="num">3</span><a href="https://instagram.com/doesdoesios">Instagram</a></li>
-              <li><span class="num">4</span><a href="https://linkedin.com/in/dezb">LinkedIn</a></li>
+        <section aria-labelledby="more-heading">
+          <h2 id="more-heading" class="section-label">More projects</h2>
+          <div class="entries">
+            <article class="entry">
+              <header class="entry-head">
+                <h3>Spatial Pong</h3>
+                <p class="when"><time datetime="2025-01">January 2025</time></p>
+              </header>
+              <p>Recreation of classic Pong in VR on Meta Quest, developed in Unity.</p>
+              <ul class="tags" aria-label="Tools for Spatial Pong">
+                <li>Unity</li>
+                <li>Meta</li>
+                <li>Git</li>
+                <li>CI/CD</li>
+                <li>C#</li>
+                <li>Rider</li>
+              </ul>
+              <figure class="demo">
+                <div class="demo-stage">
+                  <img src="assets/media/spatial-pong-poster.jpg" width="480" height="270" alt="Spatial Pong in VR: a pixelated title over a green grid court, with Quit, Settings, and Start, and the instruction to point on the control plane to move the paddle.">
+                  <video id="demo-spatial-pong" hidden width="480" height="270" poster="assets/media/spatial-pong-poster.jpg" playsinline muted loop preload="none" tabindex="-1" aria-hidden="true">
+                    <source src="assets/media/spatial-pong.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <button type="button" class="demo-toggle" aria-controls="demo-spatial-pong" aria-pressed="false">Play Spatial Pong demo</button>
+              </figure>
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/nickross4444/Spatial-Pong">GitHub<span class="visually-hidden"> repository for Spatial Pong (opens in a new tab)</span></a></p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>Warhammer Museum</h3>
+                <p class="when"><time datetime="2024">2024</time></p>
+              </header>
+              <p>KodeCo visionOS capstone.</p>
+              <ul class="tags" aria-label="Tools for Warhammer Museum">
+                <li>visionOS</li>
+              </ul>
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit/KodeCoVisionsOSCapstone">GitHub<span class="visually-hidden"> repository for Warhammer Museum (opens in a new tab)</span></a></p>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="client-heading">
+          <h2 id="client-heading" class="section-label">Client work</h2>
+          <div class="entries">
+            <article class="entry">
+              <header class="entry-head">
+                <h3>Paradigm XR</h3>
+                <p class="when">Therapy services</p>
+              </header>
+              <p>Assisted in development of an Unreal Engine VR experience. Worked on level development and interactions.</p>
+              <ul class="tags" aria-label="Tools for Paradigm XR">
+                <li>UX/UI design</li>
+                <li>Unreal Engine</li>
+                <li>Meta Quest</li>
+                <li>Shopify</li>
+              </ul>
+              <img class="project-still mark" src="assets/media/paradigm-xr.png" width="274" height="274" alt="Paradigm XR logo: the letters PXR, with a green X.">
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/posts/eddie-taliaferro-ii_here-is-a-website-preview-for-my-upcoming-activity-7271195130043289600-DQO4/">Preview<span class="visually-hidden"> of Paradigm XR on LinkedIn (opens in a new tab)</span></a></p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>BeReworn</h3>
+                <p class="when">Sustainable fashion</p>
+              </header>
+              <p>Created the BeReworn web application for a sustainable fashion startup.</p>
+              <ul class="tags" aria-label="Tools for BeReworn">
+                <li>Adalo</li>
+                <li>API</li>
+                <li>Geolocation</li>
+                <li>Stripe</li>
+              </ul>
+              <img class="project-still" src="assets/media/bereworn.png" width="548" height="690" alt="Illustration of a blue t-shirt on a hanger, with a white cat face on the chest, against pale purple." loading="lazy">
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://www.bereworn.com/">bereworn.com<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+
+            <article class="entry">
+              <header class="entry-head">
+                <h3>EvaGenomics</h3>
+                <p class="when">Genetic testing</p>
+              </header>
+              <p>Created a web app with a symptom checker, customer profiles, and integration with AI learning models.</p>
+              <ul class="tags" aria-label="Tools for EvaGenomics">
+                <li>Adalo</li>
+                <li>CSV</li>
+                <li>OpenAI</li>
+                <li>Stripe</li>
+              </ul>
+              <img class="project-still mark" src="assets/media/evagenomics.png" width="1920" height="1604" alt="EvaGenomics mark: a black silhouette of a head in profile whose neck becomes a DNA helix." loading="lazy">
+              <p class="entry-links"><a target="_blank" rel="noopener noreferrer" href="https://evagenomics.com">evagenomics.com<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </article>
+          </div>
+          <p class="note">I’m available for freelance work and would love to discuss how I can help bring ideas to life.</p>
+        </section>
+      </div>
+
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading" class="section-label">Experience</h2>
+        <div class="entries">
+          <article class="entry role">
+            <header class="entry-head">
+              <h3>Software Engineer Intern, Native Mobile</h3>
+              <p class="when">May 2026 – Aug 2026</p>
+            </header>
+            <p class="kicker">GoFundMe · San Francisco, CA</p>
+            <ul>
+              <li>Owned iOS delivery of a feature-flagged app-rating and feedback experience from technical spike through implementation, live demos, bug bashes, visual QA, and production-ready handoff.</li>
+              <li>Built state-driven SwiftUI flows, donor and organizer eligibility, suppression and payment-safety gates, accessibility, localization, and 14 analytics events; protected business logic with 72 focused tests.</li>
+              <li>Integrated typed Amplitude flags and Apollo GraphQL feedback with idempotent offline retry; helped ship SwiftUI and WidgetKit states for a native widget reaching 76K refreshes and 2.09% iOS enablement.</li>
+              <li>Placed top 15 in an AI-for-Good hackathon with Tap to Give, a React Native prototype that used AI to recommend donation amounts from event context and giving activity; built navigation and donation flows and tested on Android hardware with test cards.</li>
             </ul>
-          </section>
-          <section aria-labelledby="teams-heading">
-            <div class="col-header">
-              <h2 id="teams-heading">Experience</h2>
-              <span><a href="/images/DBResumeI2.pdf">[Resume]</a></span>
-            </div>
-            <ul class="col-list">
-              <li><span class="dot">■</span><a href="https://www.uah.edu/">University of Alabama</a><span class="year">25 - </span></li>
-              <li><span class="dot">■</span><a href="https://biography.industries/">Biography Industries</a><span class="year">25</span></li>
-              <li><span class="dot">■</span><a href="https://conferencecaptioning.com/">BeAware</a><span class="year">2024-25</span></li>
-              <li><span class="dot">■</span><a href="https://www.hfcc.edu/wfpd/classes-training#apple-developer">Henry Ford College</a><span class="year">25 - </span></li>
+          </article>
+
+          <article class="entry role" id="uah">
+            <header class="entry-head">
+              <h3><a target="_blank" rel="noopener noreferrer" href="https://www.uah.edu/">The University of Alabama in Huntsville<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+              <p class="when">June 2025 – May 2026</p>
+            </header>
+            <p class="kicker">Research Assistant IV, visionOS · Huntsville, AL</p>
+            <ul>
+              <li>Prototyped spatial interfaces for U.S. Army research, giving commanders hands-free access to real-time field information from Apple Vision Pro while reducing exposure to hazardous environments.</li>
+              <li>Engineered visionOS interactions with SwiftUI, RealityKit, ARKit hand tracking, voice commands, gesture-driven Rive animations, and a wrist-anchored command interface.</li>
+              <li>Built custom gesture classification and RealityKit systems to stabilize hand poses, control interface visibility, and position immersive content relative to tracked joints.</li>
             </ul>
-          </section>
+            <h4 class="gallery-label">Command Cuff</h4>
+            <p>VisionOS wrist-worn interface prototype. These are UI states for the cuff HUD and the sync and panel window.</p>
+            <ul class="frames frames-spatial">
+              <li><img src="assets/media/command-cuff-convoy.jpg" width="860" height="620" alt="Command Cuff wrist HUD in visionOS. It reads 0033, Convoy South, D4 Corridor."></li>
+              <li><img src="assets/media/command-cuff-sync.jpg" width="1090" height="700" alt="Command Cuff sync and panel window, with Sync Toggle, Hide Immersive Space, Open Panel View, and Open Map Playground."></li>
+            </ul>
+          </article>
+
+          <article class="entry role">
+            <header class="entry-head">
+              <h3>iOS Engineer Intern</h3>
+              <p class="when">Nov 2025 – Jan 2026</p>
+            </header>
+            <p class="kicker">Coverd · New York, NY</p>
+            <ul>
+              <li>Shipped SwiftUI Profile and Referral flows, reusable design-system components, async/await REST integrations, analytics and remote feature flags; strengthened Keychain token storage and Unity-native reconnection behavior.</li>
+            </ul>
+          </article>
+
+          <article class="entry role">
+            <header class="entry-head">
+              <h3>Founding Mobile Engineer, Currents≈</h3>
+              <p class="when">May 2025 – Aug 2025</p>
+            </header>
+            <p class="kicker"><a target="_blank" rel="noopener noreferrer" href="https://biography.industries/">Biography Industries, Inc.<span class="visually-hidden"> (opens in a new tab)</span></a> · Cambridge, MA</p>
+            <ul>
+              <li>Built and shipped Currents≈ from 0 to 1, driving most mobile implementation within a small founding iOS team and launching to approximately 1,000 early users at Columbia University.</li>
+              <li>Delivered custom camera and media flows, real-time feeds and messaging, profile widgets, analytics, and APNs/FCM notifications using SwiftUI, UIKit, AVFoundation, Firebase Auth, Firestore, Storage, and Cloud Functions. Also used LangChain workflows.</li>
+              <li>Peaked at No. 124 in the U.S. App Store’s Social Networking category; iterated on performance, security, and reliability through versions 1.0–1.1.3.</li>
+            </ul>
+          </article>
+
+          <article class="entry role">
+            <header class="entry-head">
+              <h3>Adjunct Faculty Instructor, Apple Foundations</h3>
+              <p class="when">Apr 2024 – Aug 2025</p>
+            </header>
+            <p class="kicker with-logo"><img class="org-logo" src="assets/media/henry-ford.png" width="702" height="572" alt="Henry Ford College logo in blue, with a gray curve under the word Ford." loading="lazy"><a target="_blank" rel="noopener noreferrer" href="https://www.hfcc.edu/wfpd/classes-training#apple-developer">Henry Ford College<span class="visually-hidden"> (opens in a new tab)</span></a> · Dearborn, MI</p>
+            <ul>
+              <li>Taught Swift, SwiftUI, prototyping, and Apple Human Interface Guidelines across approximately 10 cohorts of 10–20 learners, ages 14–60+, mentoring teams from product concept through functional iOS applications.</li>
+            </ul>
+          </article>
+
+          <article class="entry role">
+            <header class="entry-head">
+              <h3>Software Engineering Intern</h3>
+              <p class="when">May 2024 – Aug 2024</p>
+            </header>
+            <p class="kicker with-logo"><img class="org-logo" src="assets/media/beaware.jpg" width="400" height="400" alt="BeAware logo: a blue ear with sound-wave arcs." loading="lazy"><a target="_blank" rel="noopener noreferrer" href="https://conferencecaptioning.com/">BeAware<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            <ul>
+              <li>Developed and deployed CoreML-powered iOS transcription models in Swift.</li>
+              <li>Optimized audio-to-text processing and implemented testing protocols, achieving 99% transcription reliability.</li>
+              <li>Represented the team at CES 2024, contributing to enterprise deals valued at over $1M.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section-label">Skills</h2>
+        <div class="skill-groups">
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>Swift</li>
+            <li>Objective-C</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>Java</li>
+            <li>C#</li>
+          </ul>
+
+          <h3>Apple and spatial</h3>
+          <ul class="tags">
+            <li>SwiftUI</li>
+            <li>UIKit</li>
+            <li>RealityKit</li>
+            <li>ARKit</li>
+            <li>visionOS</li>
+            <li>WidgetKit</li>
+            <li>SwiftData</li>
+            <li>CloudKit</li>
+            <li>AVFoundation</li>
+            <li>Combine</li>
+            <li>Core Data</li>
+            <li>Swift Concurrency (async/await, actors, Sendable)</li>
+            <li>preconcurrency</li>
+          </ul>
+
+          <h3>Web and engines</h3>
+          <ul class="tags">
+            <li>HTML/CSS</li>
+            <li>Tailwind CSS</li>
+            <li>React</li>
+            <li>Flutter</li>
+            <li>Unity</li>
+            <li>Unreal Engine</li>
+          </ul>
+
+          <h3>Backend and data</h3>
+          <ul class="tags">
+            <li>Firebase</li>
+            <li>Supabase</li>
+            <li>Cloudflare</li>
+            <li>MongoDB</li>
+            <li>URLSession</li>
+            <li>Codable</li>
+            <li>REST/JSON</li>
+            <li>GraphQL</li>
+            <li>UserDefaults</li>
+            <li>Keychain</li>
+          </ul>
+
+          <h3>Tools and practice</h3>
+          <ul class="tags">
+            <li>Xcode</li>
+            <li>Reality Composer Pro</li>
+            <li>VS Code</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>GitHub Actions</li>
+            <li>CI/CD</li>
+            <li>Perforce</li>
+            <li>Swift Testing</li>
+            <li>XCTest</li>
+            <li>MVC/MVVM</li>
+            <li>dependency injection</li>
+            <li>feature flags</li>
+            <li>accessibility</li>
+            <li>localization</li>
+            <li>Figma</li>
+            <li>Sketch</li>
+            <li>Adobe Creative Suite</li>
+            <li>Spline</li>
+          </ul>
+
+          <h3>Learning</h3>
+          <p>XR frameworks, cross-platform architectures, and AI/ML development.</p>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading" class="section-label">Education</h2>
+        <div class="entries">
+          <article class="entry">
+            <header class="entry-head">
+              <h3>University of Michigan</h3>
+              <p class="when">Expected May 2027</p>
+            </header>
+            <p class="kicker with-logo"><img class="org-logo" src="assets/media/michigan.jpg" width="400" height="400" alt="University of Michigan School of Information logo: a maize block M above the letters UMSI." loading="lazy">School of Information · Ann Arbor, MI</p>
+            <p>Bachelor of Science in Information, User Experience Research and Design.</p>
+            <p>2025–Present: ColorStack at Michigan member; C.L.A.W.S. – NASA SUITS AR; XR/AI R&amp;D.</p>
+          </article>
+
+          <article class="entry">
+            <header class="entry-head">
+              <h3>Schoolcraft College</h3>
+              <p class="when">May 2022</p>
+            </header>
+            <p class="kicker with-logo"><img class="org-logo" src="assets/media/schoolcraft.png" width="224" height="224" alt="Schoolcraft College logo: a gold sail-like mark inside a blue circle." loading="lazy">Livonia, MI · 2019–2022</p>
+            <p>Associate of Science.</p>
+          </article>
         </div>
 
-        <section class="section" aria-labelledby="work-heading">
-          <div class="section-header">
-            <h1 id="work-heading" class="section-title">Work</h1>
-          </div>
-          <div class="work-grid">
-            <article class="work-item">
-              <div class="work-header">
-                <span class="work-dot" aria-hidden="true" tabindex="-1"></span>
-                <h2 class="work-title"><a href="https://apps.apple.com/us/app/currents/id6747844235">Currents≈</a></h2>
-                <p class="work-desc">A social media app meant to enhance more meaningful connections. </p>
-              </div>
-              <div class="work-image">
-                <img src="images/tabs.gif" alt="Currents app tabs animation" width="520" height="700" loading="lazy">
-              </div>
-            </article>
+        <h3 class="subhead">Certificates</h3>
+        <ul class="cert-list">
+          <li>
+            <img class="org-logo" src="assets/media/xr-bootcamp.jpg" width="900" height="900" alt="XR Bootcamp logo: a heavy black XR monogram with the words XR Bootcamp." loading="lazy">
+            <div>
+              <p>XR Bootcamp Certificate</p>
+              <p class="when">2024–2025</p>
+            </div>
+          </li>
+          <li>
+            <img class="org-logo" src="assets/media/apple-academy.jpg" width="1219" height="265" alt="Apple Developer Academy logo beside the Michigan State University wordmark and Spartan helmet." loading="lazy">
+            <div>
+              <p>Apple Developer Academy, Foundations Certificate. 10-month iOS development, design, and product program, 2023–2024.</p>
+              <p>Apple Developer Academy, Academy Program Certificate. 2024.</p>
+            </div>
+          </li>
+          <li>
+            <img class="org-logo" src="assets/media/kodeco.jpg" width="900" height="900" alt="Kodeco logo: an orange geometric K on a dark background." loading="lazy">
+            <div>
+              <p>Kodeco, iOS Accelerator Bootcamp Certificate. 2024.</p>
+              <p>Kodeco, visionOS Specialist Bootcamp Certificate. 2024.</p>
+            </div>
+          </li>
+          <li>
+            <img class="org-logo" src="assets/media/npower.jpg" width="745" height="203" alt="NPower logo in blue lowercase letters." loading="lazy">
+            <div>
+              <p>NPower, CompTIA A+. 2022–2023.</p>
+              <p>NPower, CompTIA ITF+. 2022–2023.</p>
+              <p>NPower, Google Project Management Certificate. 2022–2023.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-            <article class="work-item">
-              <div class="work-header">
-                <span class="work-dot" aria-hidden="true" tabindex="-1"></span>
-                <h2 class="work-title"><a href="https://github.com/dezdoesit/MTBXTREME">MTB-XTREME</a></h2>
-                <span class="work-year">2024</span>
-              </div>
-              <p class="work-desc">An iPad app that puts you behind the handlebars with 360° mountain bike trail views.</p>
-              <p class="work-team"><a href="https://www.apple.com/newsroom/2024/05/meet-three-swift-student-challenge-winners-changing-the-future-through-coding/">Publication link</a></p>
-              <div class="work-image">
-                <img src="images/timpic.jpeg" alt="Dez Blair with Tim Cook holding an iPad displaying the MTB-XTREME app" loading="lazy">
-              </div>
-            </article>
-          </div>
-        </section>
-      </div>
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="section-label">Contact</h2>
+        <ul class="contact-list">
+          <li><a href="mailto:dez.blair06@gmail.com">dez.blair06@gmail.com</a></li>
+          <li><a href="mailto:dezb@umich.edu">dezb@umich.edu</a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://github.com/dezdoesit">GitHub<span class="visually-hidden"> profile (opens in a new tab)</span></a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/dezb">LinkedIn<span class="visually-hidden"> profile (opens in a new tab)</span></a></li>
+          <li><a target="_blank" rel="noopener noreferrer" href="https://x.com/dezdoesios">Twitter<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="images/Dezmond-Blair-Resume.pdf">Resume (PDF)</a></li>
+        </ul>
+      </section>
     </main>
 
-    <footer>
-      <div class="container">
-        <img src="images/dez.png" alt="" class="footer-icon" aria-hidden="true" tabindex="-1">
-      </div>
+    <footer class="site-footer">
+      <p>SI 338 web accessibility project, University of Michigan.</p>
+      <p><a href="photography.html">Film photography</a></p>
     </footer>
   </div>
-  <script src="js/main.js" aria-hidden="true"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
