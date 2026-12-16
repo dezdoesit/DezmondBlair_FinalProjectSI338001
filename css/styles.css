@@ -278,6 +278,11 @@ section + section,
   padding-left: 1.15rem;
 }
 
+.role .frames {
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
 .role li + li { margin-top: 0.4rem; }
 
 .skill-groups h3 { margin-top: 1.15rem; }
